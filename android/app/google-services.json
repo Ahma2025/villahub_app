@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632658956293",
+    "project_id": "villahub-b97d7",
+    "storage_bucket": "villahub-b97d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632658956293:android:7f071fe33eb742ec84cc6c",
+        "android_client_info": {
+          "package_name": "ps.villahub.booking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAER3uvjC9na5fhDpwXv4qFOOKlmk5ZZCA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

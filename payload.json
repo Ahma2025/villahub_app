@@ -1,0 +1,9 @@
+{
+  "recipient_user_id": "27f83b35-0beb-4f78-b5f2-9f8d1079ad75",
+  "title": "VillaHub Test",
+  "body": "Push test from Edge",
+  "data": {
+    "type": "deposit_required",
+    "source": "edge-test"
+  }
+}
